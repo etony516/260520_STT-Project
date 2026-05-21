@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local configuration
+config.json
+
+# Audio and text files (user media and output results)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.wma
+*.txt
+
+# Huge models and binaries
+models/
+C:/Users/Public/stt_models_junction
+
+# Logs
+*.log
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
