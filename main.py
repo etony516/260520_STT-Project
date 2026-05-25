@@ -117,7 +117,7 @@ class STTWhisperApp(ctk.CTk):
         self.user_autosave_state = False  # 사용자 수동 자동 저장 설정 상태 보존 변수
         self.server_process = None  # llama-server 백그라운드 프로세스 보존용
 
-        self.title("Local Whisper STT (MP3 to TXT)")
+        self.title("Local Whisper STT (MP3 to TXT) 1.0")
         self.geometry("600x700")
         self.minsize(500, 600)
 
